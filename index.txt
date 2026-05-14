@@ -1,0 +1,1 @@
+﻿Q1: What is Java? A: A high-level language. Q2: Feature? A: Platform independence.
